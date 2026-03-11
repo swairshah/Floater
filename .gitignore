@@ -1,0 +1,37 @@
+# Xcode
+build/
+.build/
+DerivedData/
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/
+*.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist
+*.xcodeproj/project.xcworkspace/
+
+# Generated (recreate with: xcodegen generate)
+Hearsay.xcodeproj/
+
+# macOS
+.DS_Store
+*.swp
+*~
+.Trash/
+
+# Downloaded models (too large for git) - in ~/Library/Application Support/Hearsay/Models/
+# Don't ignore Hearsay/Models/ source code
+*.safetensors
+
+# Audio files
+*.wav
+*.mp3
+
+# Archives
+*.dmg
+*.zip
+*.tar.gz
+
+# Credentials/secrets
+*.pem
+*.p12
+dist/
+package-lock.json
+.dev/
